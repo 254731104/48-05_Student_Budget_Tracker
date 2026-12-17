@@ -1,0 +1,24 @@
+# Student Budget Tracker
+
+> Free monthly budget calculator and planner for students with category allocation, expense tracking and CSV/PDF export.
+
+Base URL: https://student-budget-tracker.pages.dev/
+
+## About
+
+Free monthly budget calculator and planner for students with category allocation, expense tracking and CSV/PDF export. All calculations run in the browser and no user data is transmitted.
+
+## Key resources
+
+- [Home](https://student-budget-tracker.pages.dev/): the interactive tool and overview
+- [About](https://student-budget-tracker.pages.dev/about.html): who builds this tool and how it is made
+- [FAQ](https://student-budget-tracker.pages.dev/faq.html): frequently asked questions
+- [Privacy](https://student-budget-tracker.pages.dev/privacy.html): data handling policy
+
+## Questions this site answers
+
+- How do students make a monthly budget?
+- What percentage of income should go to rent?
+- How do I track expenses as a student?
+
+Last reviewed: 2026-12-17
